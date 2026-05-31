@@ -1,0 +1,8 @@
+{
+  "id": "reworked-tpa",
+  "name": "Reworked TPA",
+  "version": "3.2.0",
+  "description": "A simple cross-server TPA plugin for Velocity.",
+  "authors": ["DemoDev"],
+  "main": "com.demodev.reworkedtpa.ReworkedTPA"
+}
